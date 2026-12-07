@@ -42,13 +42,13 @@ class Solution {
                         grid[nr][nc]=2;
                         fresh--;
                         q.add(new Pair(nr,nc));
-                        rotten=true;
+                        //rotten=true;
                     }
                 }
             }
-            if(rotten){
+            //if(rotten){
                 minutes++;
-            }
+            //}
 
         }
         if(fresh==0) return minutes;
