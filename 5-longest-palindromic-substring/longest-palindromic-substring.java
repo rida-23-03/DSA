@@ -1,12 +1,12 @@
 class Solution {
     public String longestPalindrome(String s) {
         int maxlen=0;
-        int l=0;
-        int r=0;
+        //int l=0;
+        //int r=0;
         int start=0;
         for(int i=0;i<s.length();i++){
-            l=i;
-            r=i;
+            int l=i;
+            int r=i;
             while(l>=0 && r<s.length() && s.charAt(l)==s.charAt(r)){
                 int len=r-l+1;
                 if(len>maxlen){
